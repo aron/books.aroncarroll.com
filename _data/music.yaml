@@ -1,4 +1,19 @@
 items:
+  - title: Bobby
+    album: Lost Weekend
+    artist: Phoebe Bridgers
+    timestamp: '29 Nov 2026, 17:48'
+    link: 'https://www.last.fm/music/Phoebe+Bridgers/_/Bobby'
+  - title: Kill Me
+    album: Lost Weekend
+    artist: Phoebe Bridgers
+    timestamp: '29 Nov 2026, 17:48'
+    link: 'https://www.last.fm/music/Phoebe+Bridgers/_/Kill+Me'
+  - title: The Outside
+    album: Lost Weekend
+    artist: Phoebe Bridgers
+    timestamp: '29 Nov 2026, 17:44'
+    link: 'https://www.last.fm/music/Phoebe+Bridgers/_/The+Outside'
   - title: Lost Boys
     album: Lost Weekend
     artist: Phoebe Bridgers
